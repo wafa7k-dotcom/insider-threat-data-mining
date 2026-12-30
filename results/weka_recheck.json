@@ -1,0 +1,46 @@
+{
+  "full_dataset": {
+    "J48": {
+      "accuracy": 0.9657751989684763,
+      "always_normal_accuracy": 0.9504357298474946,
+      "precision": 0.9791666666666666,
+      "recall": 0.3162143978470509,
+      "specificity": 0.9996491433249518,
+      "f1": 0.47804712663163246,
+      "missed": 3049,
+      "false_alarms": 30
+    },
+    "NaiveBayes": {
+      "accuracy": 0.9667867146858744,
+      "always_normal_accuracy": 0.9504357298474946,
+      "precision": 0.9754363283775048,
+      "recall": 0.3384166853554609,
+      "specificity": 0.9995555815449388,
+      "f1": 0.5024975024975025,
+      "missed": 2950,
+      "false_alarms": 38
+    }
+  },
+  "subset20": {
+    "J48": {
+      "accuracy": 0.8333333333333334,
+      "always_normal_accuracy": 0.6666666666666666,
+      "precision": 1.0,
+      "recall": 0.5,
+      "specificity": 1.0,
+      "f1": 0.6666666666666666,
+      "missed": 1,
+      "false_alarms": 0
+    },
+    "NaiveBayes": {
+      "accuracy": 0.6666666666666666,
+      "always_normal_accuracy": 0.6666666666666666,
+      "precision": 0.5,
+      "recall": 0.5,
+      "specificity": 0.75,
+      "f1": 0.5,
+      "missed": 1,
+      "false_alarms": 1
+    }
+  }
+}

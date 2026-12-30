@@ -1,0 +1,35 @@
+{
+  "always_normal": {
+    "accuracy": 0.6,
+    "always_normal_accuracy": 0.6,
+    "precision": 0.0,
+    "recall": 0.0,
+    "specificity": 1.0,
+    "f1": 0.0,
+    "missed": 8,
+    "false_alarms": 0,
+    "pr_auc": 0.4
+  },
+  "NaiveBayes": {
+    "accuracy": 1.0,
+    "always_normal_accuracy": 0.6,
+    "precision": 1.0,
+    "recall": 1.0,
+    "specificity": 1.0,
+    "f1": 1.0,
+    "missed": 0,
+    "false_alarms": 0,
+    "pr_auc": 1.0
+  },
+  "DecisionTree": {
+    "accuracy": 0.85,
+    "always_normal_accuracy": 0.6,
+    "precision": 1.0,
+    "recall": 0.625,
+    "specificity": 1.0,
+    "f1": 0.7692307692307693,
+    "missed": 3,
+    "false_alarms": 0,
+    "pr_auc": 0.775
+  }
+}

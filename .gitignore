@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+data/*
+!data/subset20.csv
+!data/weka_confusion_matrices.json

@@ -1,0 +1,11 @@
+{
+  "source": "WEKA Explorer output, 70/30 percentage split (read from the project screenshots)",
+  "full_dataset": {
+    "J48": {"tn": 85475, "fp": 30, "fn": 3049, "tp": 1410},
+    "NaiveBayes": {"tn": 85467, "fp": 38, "fn": 2950, "tp": 1509}
+  },
+  "subset20": {
+    "J48": {"tn": 4, "fp": 0, "fn": 1, "tp": 1},
+    "NaiveBayes": {"tn": 3, "fp": 1, "fn": 1, "tp": 1}
+  }
+}
